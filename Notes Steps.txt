@@ -1,0 +1,51 @@
+STEP 1 — PROJECT SETUP
+
+Create Solution
+mkdir EcommerceSystem
+cd EcommerceSystem
+dotnet new sln -n EcommerceSystem 
+
+Create Clean Architecture Projects
+mkdir src tests
+
+cd src
+
+dotnet new webapi -n Api
+dotnet new classlib -n Application
+dotnet new classlib -n Domain
+dotnet new classlib -n Infrastructure
+
+cd ../tests
+
+dotnet new xunit -n UnitTests
+dotnet new xunit -n IntegrationTests
+
+
+Add projects to solution
+cd ..
+
+dotnet sln add src/Api
+dotnet sln add src/Application
+dotnet sln add src/Domain
+dotnet sln add src/Infrastructure
+
+dotnet sln add tests/UnitTests
+dotnet sln add tests/IntegrationTests
+
+
+Add Project References
+cd src
+
+dotnet add Api reference Application
+dotnet add Api reference Infrastructure
+
+dotnet add Application reference Domain
+
+dotnet add Infrastructure reference Application
+dotnet add Infrastructure reference Domain
+
+
+
+Run initial API
+cd Api
+dotnet run
