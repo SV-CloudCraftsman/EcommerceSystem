@@ -49,3 +49,60 @@ dotnet add Infrastructure reference Domain
 Run initial API
 cd Api
 dotnet run
+
+FINAL GITHUB STRUCTURE
+
+EcommerceSystem/
+│
+├── src/
+│   ├── Api/
+│   ├── Application/
+│   ├── Domain/
+│   └── Infrastructure/
+│
+├── tests/
+│   ├── UnitTests/
+│   └── IntegrationTests/
+│
+├── EcommerceSystem.sln
+
+
+
+
+MODULE 1 — CLEAN CRUD API (PROPER LAYERING)
+
+STEP-BY-STEP IMPLEMENTATION
+
+📁 Domain Layer
+📄 Domain/Entities/Product.cs
+
+
+📁 Application Layer
+📄 DTO
+Application/DTOs/ProductDto.cs
+📄 Interface
+Application/Interfaces/IProductService.cs
+📄 Service Implementation
+Application/Services/ProductService.cs
+📄 Repository Interface
+Application/Interfaces/IProductRepository.cs
+
+
+📁 Infrastructure Layer
+Install EF Core
+📄 DbContext
+Infrastructure/Data/AppDbContext.cs
+📄 Repository Implementation
+Infrastructure/Repositories/ProductRepository.cs
+
+
+📁 API Layer
+📄 Controller
+Api/Controllers/ProductController.cs
+📄 DI Setup
+Api/Program.cs
+📄 appsettings.json
+For connection string
+
+
+▶️ RUN

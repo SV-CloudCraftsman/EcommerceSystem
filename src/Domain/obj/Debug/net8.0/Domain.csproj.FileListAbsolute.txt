@@ -5,6 +5,7 @@
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.sourcelink.json
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.dll
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/refint/Domain.dll
 /Users/shubhamvishwakarma/shubh/projects/dotnet/EcommerceSystem/src/Domain/obj/Debug/net8.0/Domain.pdb
